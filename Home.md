@@ -6,7 +6,7 @@ lcc的目标如下:
 
 1. 实现全部c99/c11特性的c编译器，后端基于最新的llvm版本，目前是llvm15
 2. 代码可读性要好
-3. 是尽可能使用现代C++来进行开发
+3. 尽可能使用现代C++来进行开发
 
 lcc由lexer/parser/sematics/codegen组成
 
