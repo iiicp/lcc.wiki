@@ -18,8 +18,6 @@ https://space.bilibili.com/181099947/video
 
 感兴趣的可以加入我们的兴趣群，如果视频对您有点帮忙，也可以适当的donate.
 
-<img src="https://user-images.githubusercontent.com/7499974/201078874-c44fb813-ce8b-43cf-a367-0d4804343108.jpeg" width="450px">
-
 <img src="https://user-images.githubusercontent.com/7499974/201080652-4f2588f5-56e2-45c6-b76c-138739d69f3b.jpeg" width="380px">
 
 
